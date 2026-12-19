@@ -21,26 +21,26 @@ function Home() {
         {
             id: 1,
             title: "Space Adventure",
-            subtitle: "Issue #42 · Science",
+            subtitle: "Issue #42 · Starry Night",
             image: "🚀",
-            tag: "NEW",
-            color: "#1A2332"
+            tag: "NEW YEAR",
+            color: "linear-gradient(145deg, #0d1b2a 0%, #1b2a4a 100%)"
         },
         {
             id: 2,
             title: "Dino World",
-            subtitle: "Issue #41 · History",
+            subtitle: "Issue #41 · Winter Trail",
             image: "🦕",
-            tag: "",
-            color: "#0B5563"
+            tag: "SPECIAL",
+            color: "linear-gradient(145deg, #0a3622 0%, #146c43 100%)"
         },
         {
             id: 3,
             title: "Ocean Mysteries",
-            subtitle: "Issue #40 · Nature",
+            subtitle: "Issue #40 · Frost & Ice",
             image: "🌊",
-            tag: "",
-            color: "#4ECDC4"
+            tag: "HOLIDAY",
+            color: "linear-gradient(145deg, #7f1d1d 0%, #c41e3a 100%)"
         }
     ];
 
@@ -54,10 +54,11 @@ function Home() {
                 <div className="container">
                     <div className="greeting-header">
                         <div className="greeting-info">
-                            <div className="avatar">👋</div>
+                            <div className="avatar">🎅</div>
                             <div>
-                                <h1 className="greeting-title">Hi, {username}! 👋</h1>
-                                <p className="greeting-subtitle">Ready to explore?</p>
+                                <div className="holiday-edition-pill">🎄 Christmas Special &amp; New Year 2027 Edition 🎆</div>
+                                <h1 className="greeting-title">Hi, {username}! ❄️</h1>
+                                <p className="greeting-subtitle">Wishing you a magical holiday full of fun &amp; learning!</p>
                             </div>
                         </div>
                         <div className="points-badge">
@@ -67,13 +68,14 @@ function Home() {
                     </div>
 
                     {/* Magic Story Maker Banner */}
-                    <div className="magic-story-banner">
+                    <div className="magic-story-banner" onClick={() => navigate('/ai-content')}>
                         <div className="banner-content">
-                            <span className="new-badge">NEW!</span>
-                            <h2 className="banner-title">Magic Story Maker ✨</h2>
-                            <p className="banner-subtitle">Create your own adventure!</p>
+                            <span className="new-badge">🎁 HOLIDAY SPECIAL</span>
+                            <h2 className="banner-title">Magic Story Maker ✨🎄</h2>
+                            <p className="banner-subtitle">Create your own Christmas or New Year 2027 adventure!</p>
                         </div>
-                        <button className="menu-icon" onClick={() => navigate('/ai-content')}>
+                        <div className="banner-festive-deco" aria-hidden="true">⛄🦌🎆</div>
+                        <button className="menu-icon" onClick={(e) => { e.stopPropagation(); navigate('/ai-content'); }} aria-label="Open Magic Story Maker">
                             <span className="icon-bars">☰</span>
                         </button>
                     </div>
@@ -84,7 +86,7 @@ function Home() {
             <section className="featured-section">
                 <div className="container">
                     <div className="section-header">
-                        <h2 className="section-title">Fresh Off the Press 📰</h2>
+                        <h2 className="section-title">Fresh Off the Press 🎁📰</h2>
                         <Link to="/magazines" className="see-all-link">See All</Link>
                     </div>
 
@@ -93,7 +95,7 @@ function Home() {
                             <div
                                 key={item.id}
                                 className="featured-card"
-                                style={{ backgroundColor: item.color }}
+                                style={{ background: item.color }}
                                 onClick={() => navigate('/magazines')}
                             >
                                 {item.tag && <span className="card-tag">{item.tag}</span>}
@@ -122,7 +124,7 @@ function Home() {
             {/* What do you want to do? */}
             <section className="activities-section home-activities-section">
                 <div className="container">
-                    <h2 className="section-title">What do you want to do? 🎮</h2>
+                    <h2 className="section-title">Holiday Activities — What do you want to do? 🎄</h2>
 
                     <div className="home-activities-grid">
                         <div className="home-activity-card purple-theme" onClick={() => navigate('/puzzles')}>
@@ -169,10 +171,11 @@ function Home() {
                     {!isAuthenticated && (
                         <div className="cta-section">
                             <div className="cta-content">
-                                <h2>Ready to start your adventure?</h2>
+                                <h2>Merry Christmas &amp; Happy New Year 2027! 🎆</h2>
+                                <p className="cta-subtitle">Join the festive fun with magazines, puzzles, stories &amp; games!</p>
                                 <div className="cta-buttons">
                                     <Link to="/register" className="btn btn-primary btn-large">
-                                        Join POSAN! 🌟
+                                        Join POSAN! 🎄
                                     </Link>
                                     <Link to="/login" className="btn btn-secondary btn-large">
                                         Login

@@ -7,24 +7,21 @@ function RunningBanner() {
     if (!isVisible) return null;
 
     const bannerItems = [
-        { icon: '🎂', text: 'Happy Birthday Sanvika! (07 Aug)', highlight: true },
-        { icon: '✨', text: 'Wishing you a year filled with magic, laughter & learning! 🎈' },
-        { icon: '🥳', text: 'Happy Birthday Sanvika! 07 Aug 💖' },
-        { icon: '🎁', text: 'Keep shining bright Little Star! 🌟' },
-        { icon: '🎂', text: 'Happy Birthday Poshika! (26 Aug)', highlight: true },
-        { icon: '🌸', text: 'Wishing Poshika a wonderful birthday full of joy & surprises! 🎀' },
-        { icon: '🥳', text: 'Happy Birthday Poshika! 26 Aug 💖' },
-        { icon: '🌟', text: 'You are amazing Poshika — keep blooming & shining! 🌺' },
+        { icon: '🎄', text: 'Merry Christmas & Happy New Year 2027 from POSAN!', highlight: true },
+        { icon: '🎅', text: 'Welcome to the Christmas Special & New Year Edition! ❄️' },
+        { icon: '🎁', text: 'Unwrap holiday magazines, snowy puzzles & festive games! 🧩' },
+        { icon: '🎆', text: 'Sparkle into 2027 with magic, laughter & learning! ✨', highlight: true },
+        { icon: '⛄', text: 'Create a cozy winter tale in the Magic Story Maker! 🦌' },
         { icon: '📅', text: 'Check out our new', linkText: 'Reminder App', link: 'http://140.245.215.103:8080/' },
-        { icon: '🎉', text: 'POSAN Celebration Special!', highlight: true },
-        { icon: '⭐', text: 'Explore magazines, fun puzzles & exciting games today! 🎮' },
+        { icon: '🎂', text: 'Happy Birthday Sanvika! (07 Aug)' },
+        { icon: '🎂', text: 'Happy Birthday Poshika! (26 Aug)' },
     ];
 
     return (
-        <div className="running-banner-wrapper" role="region" aria-label="Birthday Announcement">
+        <div className="running-banner-wrapper" role="region" aria-label="Christmas and New Year Edition Announcement">
             <div className="running-banner-tag">
-                <span className="party-popper">🎉</span>
-                <span className="tag-label">SPECIAL</span>
+                <span className="party-popper">🎄</span>
+                <span className="tag-label">XMAS &amp; NY &apos;27</span>
             </div>
             
             <div className="running-banner-track-container">
@@ -37,7 +34,7 @@ function RunningBanner() {
                                 <span className="item-text">
                                     {item.text}{item.link && <> <a href={item.link} target="_blank" rel="noopener noreferrer" style={{ color: '#FFD700', textDecoration: 'underline', fontWeight: 'bold' }}>{item.linkText}</a></>}
                                 </span>
-                                <span className="item-separator">★</span>
+                                <span className="item-separator">❄</span>
                             </span>
                         ))}
                     </div>
@@ -49,7 +46,7 @@ function RunningBanner() {
                                 <span className="item-text">
                                     {item.text}{item.link && <> <a href={item.link} target="_blank" rel="noopener noreferrer" style={{ color: '#FFD700', textDecoration: 'underline', fontWeight: 'bold' }}>{item.linkText}</a></>}
                                 </span>
-                                <span className="item-separator">★</span>
+                                <span className="item-separator">❄</span>
                             </span>
                         ))}
                     </div>

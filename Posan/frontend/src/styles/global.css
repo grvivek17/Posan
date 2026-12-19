@@ -1,29 +1,32 @@
 /* Global Styles and CSS Variables */
 :root {
-  /* Kid-Friendly Color Palette - Matching Reference */
-  --primary-yellow: #FFE500;
-  --primary-yellow-dark: #E5CE00;
-  --secondary-color: #4ECDC4;
-  --dark-navy: #1A2332;
-  --dark-teal: #0B5563;
-  --bright-pink: #FF6B9D;
-  --bright-purple: #8B5CF6;
-  --bright-orange: #FF9F1C;
-  --bright-green: #10B981;
-  --light-blue: #A3E4F0;
-  --light-pink: #FFE4EF;
+  /* Christmas Special & New Year 2027 Edition Palette */
+  --primary-yellow: #FFD700;
+  --primary-yellow-dark: #E0B800;
+  --primary-color: #C41E3A;
+  --primary-dark: #8B001C;
+  --accent-yellow: #FFD700;
+  --secondary-color: #0F5132;
+  --dark-navy: #0D1B2A;
+  --dark-teal: #0F5132;
+  --bright-pink: #C41E3A;
+  --bright-purple: #1B2A4A;
+  --bright-orange: #D97706;
+  --bright-green: #146C43;
+  --light-blue: #BAE6FD;
+  --light-pink: #FDE8EC;
 
-  /* Background Colors */
-  --bg-primary: #F5F5F5;
+  /* Background Colors - Winter Snow & Frost */
+  --bg-primary: #F0F7FD;
   --bg-secondary: #FFFFFF;
   --bg-card: #FFFFFF;
-  --bg-yellow: #FFE500;
-  --bg-light-gray: #F9FAFB;
+  --bg-yellow: #FFD700;
+  --bg-light-gray: #F4F8FC;
 
   /* Text Colors */
-  --text-primary: #1A1A1A;
-  --text-secondary: #666666;
-  --text-light: #999999;
+  --text-primary: #0D1B2A;
+  --text-secondary: #475569;
+  --text-light: #7C8EA6;
   --text-white: #FFFFFF;
 
   /* Shadows - More prominent for depth */
@@ -183,7 +186,7 @@ button {
 }
 
 .btn-accent:hover {
-  background: #E5527D;
+  background: #9B111E;
   transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
 }

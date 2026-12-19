@@ -4,17 +4,18 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #0a3622 0%, #0f5132 100%);
+    border: 1px solid rgba(255, 215, 0, 0.6);
     padding: 8px 16px;
     border-radius: 20px;
-    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 4px 12px rgba(10, 54, 34, 0.35);
     transition: all 0.3s ease;
     cursor: pointer;
 }
 
 .points-display-compact:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 6px 16px rgba(255, 215, 0, 0.35);
 }
 
 .points-display-compact .level-icon {
@@ -42,11 +43,12 @@
 
 /* Full Display */
 .points-display-full {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #0d1b2a 0%, #0f5132 55%, #8b001c 100%);
+    border: 2px solid rgba(255, 215, 0, 0.5);
     border-radius: 20px;
     padding: 24px;
     color: white;
-    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 10px 30px rgba(13, 27, 42, 0.28);
     margin-bottom: 24px;
 }
 
@@ -138,7 +140,7 @@
 
 .progress-fill {
     height: 100%;
-    background: linear-gradient(90deg, #ffd89b 0%, #19547b 100%);
+    background: linear-gradient(90deg, #ffe066 0%, #f59e0b 55%, #c41e3a 100%);
     border-radius: 10px;
     transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;

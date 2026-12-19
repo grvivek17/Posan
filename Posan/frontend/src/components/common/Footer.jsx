@@ -8,8 +8,8 @@ function Footer() {
             <div className="container">
                 <div className="footer-content">
                     <div className="footer-section">
-                        <h3>🎨 POSAN</h3>
-                        <p>Making learning fun for kids!</p>
+                        <h3>🎄 POSAN</h3>
+                        <p>Wishing you a Merry Christmas &amp; a sparkling New Year 2027! ✨</p>
                     </div>
 
                     <div className="footer-section">
@@ -33,7 +33,7 @@ function Footer() {
                 </div>
 
                 <div className="footer-bottom">
-                    <p>&copy; 2024 POSAN. All rights reserved. Made with ❤️ for kids!</p>
+                    <p>&copy; 2026–2027 POSAN · Christmas Special &amp; New Year Edition 🎅🎆 · Made with ❤️ for kids!</p>
                 </div>
             </div>
         </footer>

@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import './styles/global.css';
 import './styles/animations.css';
+import './styles/festive.css';
 
 // Auto-redirect from legacy Vercel domain to self-hosted server
 if (typeof window !== 'undefined' && window.location.hostname.includes('vercel.app')) {
@@ -43,6 +44,7 @@ import Header from './components/common/Header';
 import Footer from './components/common/Footer';
 import ScrollToTop from './components/common/ScrollToTop';
 import BottomNav from './components/common/BottomNav';
+import FestiveOverlay from './components/common/FestiveOverlay';
 
 function App() {
     const [isAuthenticated, setIsAuthenticated] = React.useState(false);
@@ -56,7 +58,8 @@ function App() {
     return (
         <Router>
             <ScrollToTop />
-            <div className="app">
+            <div className="app festive-theme">
+                <FestiveOverlay />
                 <RunningBanner />
                 <Header isAuthenticated={isAuthenticated} setIsAuthenticated={setIsAuthenticated} />
                 <main className="main-content">

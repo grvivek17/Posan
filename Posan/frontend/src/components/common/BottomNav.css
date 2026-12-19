@@ -3,10 +3,11 @@
     bottom: 0;
     left: 0;
     right: 0;
-    background: var(--text-primary);
+    background: linear-gradient(90deg, #0d1b2a 0%, #0f5132 50%, #8b001c 100%);
+    border-top: 2px solid rgba(255, 215, 0, 0.7);
     padding: 0.75rem 0;
     padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
-    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 -4px 16px rgba(13, 27, 42, 0.25);
     z-index: 1000;
     display: none;
 }
@@ -37,7 +38,8 @@
 }
 
 .bottom-nav-item.highlight .nav-icon-wrapper {
-    background: var(--primary-yellow);
+    background: linear-gradient(135deg, #ffe066 0%, #f59e0b 100%);
+    border: 2px solid #ffffff;
     width: 56px;
     height: 56px;
     border-radius: 50%;
@@ -45,7 +47,7 @@
     align-items: center;
     justify-content: center;
     margin-top: -28px;
-    box-shadow: var(--shadow-lg);
+    box-shadow: 0 6px 18px rgba(255, 215, 0, 0.45);
 }
 
 .bottom-nav-item.highlight .nav-icon {

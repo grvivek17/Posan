@@ -58,7 +58,8 @@ function Header({ isAuthenticated, setIsAuthenticated }) {
                 <div className="header-content">
                     {/* Left: Logo */}
                     <Link to="/" className="logo">
-                        <h1 className="logo-text">🎨 POSAN</h1>
+                        <h1 className="logo-text">🎄 POSAN</h1>
+                        <span className="edition-badge">✨ Xmas &amp; NY &apos;27</span>
                     </Link>
 
                     {/* Center: Main Navigation */}
@@ -109,6 +110,12 @@ function Header({ isAuthenticated, setIsAuthenticated }) {
                         )}
                     </div>
                 </div>
+            </div>
+            <div className="festive-lights" aria-hidden="true">
+                {Array.from({ length: 18 }).map((_, i) => {
+                    const colors = ['red', 'gold', 'green', 'blue'];
+                    return <span key={i} className={`festive-bulb ${colors[i % colors.length]}`} />;
+                })}
             </div>
         </header>
     );
